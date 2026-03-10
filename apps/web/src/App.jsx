@@ -768,7 +768,7 @@ function CreateRequestPage() {
         <label>Last name<input value={form.receivingPersonLastname} onChange={(e) => setForm({ ...form, receivingPersonLastname: e.target.value })} /></label>
         <label>Email<input type="email" value={form.receivingPersonEmail} onChange={(e) => setForm({ ...form, receivingPersonEmail: e.target.value })} /></label>
         <label>Phone<input value={form.receivingPersonPhone} onChange={(e) => setForm({ ...form, receivingPersonPhone: e.target.value })} /></label>
-        <label>Date<input type="date" value={form.targetReceivingBy} onChange={(e) => setForm({ ...form, targetReceivingBy: e.target.value })} /></label>
+        <label>Required Date<input type="date" value={form.targetReceivingBy} onChange={(e) => setForm({ ...form, targetReceivingBy: e.target.value })} /></label>
         <button type="submit">Submit</button>
         {status ? <small>{status}</small> : null}
       </form>
